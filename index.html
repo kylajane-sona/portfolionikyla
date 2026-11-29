@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Kyla - about, contact, projects and certificates." />
+  <title>Kyla | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER & NAVIGATION ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">Kyla</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+        </button>
+        <button class="hamburger" id="hamburger" type="button"
+                aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HOME / HERO ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <p class="hero-hello">Hello, I'm</p>
+        <h1>KYLA JANE LAGRIMA SONA </h1>
+        <p class="hero-title">Bachelor of Sceince in Information Technology Major in Software Development </p>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ME (introduction) ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-photo">
+            <img src="assets/profile.jpg" alt="Photo of Kyla" />
+          </div>
+            <article class="about-text">
+            <h3>Introduction</h3>
+            <p>
+              I'm Kyla, a student who believes education opens doors. I'm earning my degree at West Visayas State University with one big goal: to build a career overseas. I want to work in a place where effort is valued, opportunities are fair, and I can keep learning and growing. I'm disciplined, determined, and willing to work hard for the life I'm aiming for.
+            </p>
+            <p>
+              "Nag aral lang naman kasi required."
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--  CONTACT  -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <ul class="contact-list">
+          <li class="contact-card">
+            <span class="contact-label">Email</span>
+            <a href="mailto:youremail@example.com">kylajane.sona@wvsu.edu.ph</a>
+          </li>
+          <li class="contact-card">
+            <span class="contact-label">Phone</span>
+            <a href="tel:+630000000000">09951923832</a>
+          </li>
+          <li class="contact-card">
+            <span class="contact-label">Location</span>
+            <span>Sinuagan, Badiangan, Iloilo</span>
+          </li>
+          <li class="contact-card">
+            <span class="contact-label">Social</span>
+            <a href="https://github.com/kylajane-sona" target="_blank" rel="noopener">github.com/kylajane-sona</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!--  PROJECTS  -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-thumb">
+              <img src="assets/hanarenz.png" alt="Hanarenz Bakeshop website screenshot" />
+            </div>
+            <div class="project-body">
+              <h3>Hanarenz Bakeshop</h3>
+              <p>A responsive bakeshop website built with HTML, CSS and JavaScript.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-links">
+                <a href="https://github.com/kylajane-sona/hanarenz-bakeshop-" target="_blank" rel="noopener">Source</a>
+                <a href="https://kylajane-sona.github.io/hanarenz-bakeshop-/" target="_blank" rel="noopener">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="python">
+            <div class="project-thumb">
+              <img src="assets/gate pass.png" alt="WVSU LC Gate Pass system screenshot" />
+            </div>
+            <div class="project-body">
+              <h3>WVSU LC Gate Pass</h3>
+              <p>A gate pass system for WVSU Language Center that records and manages visitor and student entry.</p>
+              <div class="tags"><span>JavaScript</span><span>MySQL</span></div>
+              <div class="project-links">
+                <a href="https://github.com/kylajane-sona/WVSU-LC-gate-pass" target="_blank" rel="noopener">Source</a>
+                <a href="https://kylajane-sona.github.io/WVSU-L-gate-pass/" target="_blank" rel="noopener">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-thumb">
+              <img src="assets/furnifind.png" alt="FurniFind website screenshot" />
+            </div>
+            <div class="project-body">
+              <h3>FurniFind</h3>
+              <p>A furniture shopping website where users can browse, search and find furniture for their home.</p>
+              <div class="tags"><span>PHP</span><span>MySQL</span></div>
+              <div class="project-links">
+                <a href="https://github.com/kylajane-sona/FurniFind" target="_blank" rel="noopener">Source</a>
+                <a href="https://kylajane-sona.github.io/FurniFind/" target="_blank" rel="noopener">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="design">
+            <div class="project-thumb">Project 4 Image</div>
+            <div class="project-body">
+              <h3>Project Title 4</h3>
+              <p>Short description of this project. Replace with your own text.</p>
+              <div class="tags"><span>Figma</span><span>UI/UX</span></div>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Source</a>
+                <a href="#" target="_blank" rel="noopener">Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="no-results" id="no-results" hidden>No projects in this category yet.</p>
+      </div>
+    </section>
+
+    <!--  CERTIFICATES  -->
+    <section id="certificates" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Certificates</h2>
+        <p class="section-sub">Click a certificate to view it.</p>
+
+        <div class="cert-grid">
+          <button class="cert-item" type="button"
+                  data-title="Certificate Title 1"
+                  data-desc="Placeholder description for Certificate 1. Write who issued it, the date, and what it was for.">
+            <img src="assets/certificate1.png" alt="Certificate 1" loading="lazy" />
+          </button>
+
+          <button class="cert-item" type="button"
+                  data-title="Certificate Title 2"
+                  data-desc="Placeholder description for Certificate 2. Write who issued it, the date, and what it was for.">
+            <img src="assets/certificate2.png" alt="Certificate 2" loading="lazy" />
+          </button>
+
+          <button class="cert-item" type="button"
+                  data-title="Certificate Title 3"
+                  data-desc="Placeholder description for Certificate 3. Write who issued it, the date, and what it was for.">
+            <img src="assets/certificate3.png" alt="Certificate 3" loading="lazy" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!--  FOOTER  -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Kyla. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!--  CERTIFICATE MODAL  -->
+  <div class="modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box">
+      <button class="modal-close" type="button" aria-label="Close" data-close>&times;</button>
+      <img id="modal-img" src="" alt="" />
+      <div class="modal-info">
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
